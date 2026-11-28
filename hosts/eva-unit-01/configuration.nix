@@ -152,6 +152,7 @@
     systemctl-tui
     tldr
     (unp.override {extraBackends = [unrar p7zip];})
+    vi-mongo
     vulkan-tools
     wineWow64Packages.waylandFull
     winetricks
