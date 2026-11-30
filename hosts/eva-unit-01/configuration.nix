@@ -93,6 +93,7 @@
     chromium
     davinci-resolve
     gimp3-with-plugins
+    librewolf
     lmms
     lutris
     mangohud

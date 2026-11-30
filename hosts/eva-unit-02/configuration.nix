@@ -86,6 +86,7 @@
 
     # programs
     chromium
+    librewolf
     lutris
     obsidian
     pavucontrol
