@@ -93,7 +93,6 @@
     chromium
     davinci-resolve
     gimp3-with-plugins
-    librewolf
     lmms
     lutris
     mangohud
@@ -119,6 +118,8 @@
 
     # programs
     (discord.override {withVencord = true;})
+    firefox
+    librewolf
     neovim
     nushell
     vesktop
