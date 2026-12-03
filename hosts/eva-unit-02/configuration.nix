@@ -164,7 +164,7 @@
     gnumake
     go
     netcoredbg
-    nodejs
+    nodejs_26
 
     # lsps
     omnisharp-roslyn
