@@ -109,6 +109,7 @@
 
     # programs
     (discord.override {withVencord = true;})
+    firefox
     neovim
     vesktop
     nushell
