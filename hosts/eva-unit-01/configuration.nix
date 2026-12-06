@@ -175,7 +175,7 @@
     jdk8_headless
     maven
     netcoredbg
-    nodejs
+    nodejs_26
 
     # lsps
     angular-language-server
