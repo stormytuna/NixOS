@@ -7,7 +7,6 @@
     nixpkgs-master.url = "github:nixos/nixpkgs/c341e3cd2171";
 
     foundry-vtt.url = "github:nix-foundryvtt/nix-foundryvtt";
-    millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     spicetify-nix.url = "github:Gerg-L/spicetify-nix";
   };

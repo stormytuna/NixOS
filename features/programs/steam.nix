@@ -1,12 +1,8 @@
-{pkgs, inputs, ...}: {
-  programs.steam =
-  let
-    millenniumPackage = inputs.millennium.packages.${pkgs.stdenv.hostPlatform.system}.default;
-  in
-  {
+{pkgs, pkgs-unstable, ...}: {
+  programs.steam = {
     enable = true;
 
-    package = millenniumPackage.override {
+    package = pkgs-unstable.steamWithMillennium.override {
       extraPkgs = pkgs:
         # required for gamescope
         with pkgs; [
