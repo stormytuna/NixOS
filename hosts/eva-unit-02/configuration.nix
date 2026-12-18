@@ -169,13 +169,14 @@
     nodejs_26
 
     # lsps
-    omnisharp-roslyn
-    csharp-ls
-    lua-language-server
-    typescript-language-server
-    nil
     angular-language-server
+    csharp-ls
     gopls
+    lua-language-server
+    nil
+    omnisharp-roslyn
+    typescript-language-server
+    vscode-css-languageserver
   ]) ++ (with pkgs-master; [
     # info: packages directly served from the master branch
     # anything here should only be here temporarily

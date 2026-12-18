@@ -186,6 +186,7 @@
     nil
     omnisharp-roslyn
     typescript-language-server
+    vscode-css-languageserver
     vscode-langservers-extracted
     zls
   ]) ++ (with pkgs-master; [
