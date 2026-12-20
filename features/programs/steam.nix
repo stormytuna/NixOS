@@ -2,7 +2,7 @@
   programs.steam = {
     enable = true;
 
-    package = pkgs-unstable.steamWithMillennium.override {
+    package = pkgs-unstable.steam.override {
       extraPkgs = pkgs:
         # required for gamescope
         with pkgs; [
