@@ -23,6 +23,7 @@
 
     extraCompatPackages = with pkgs; [
       proton-ge-bin
+      pkgs-unstable.dwproton-bin
     ];
 
     # allow online play
