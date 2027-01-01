@@ -36,6 +36,7 @@
     tmux
     vim
     gh
+    flavours
   ]) ++ (with pkgs-unstable; [
     # nushell config in ~/.config/nushell sources these
     carapace
