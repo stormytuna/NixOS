@@ -63,6 +63,26 @@
           });
         };
       };
+      magi = nixpkgs.lib.nixosSystem {
+        modules = [
+          ./hosts/magi/configuration.nix
+        ];
+        specialArgs = {
+          inherit inputs;
+          pkgs-unstable = import nixpkgs-unstable {
+            system = "x86_64-linux";
+            config.allowUnfree = true;
+          };
+          pkgs-master = import nixpkgs-master {
+            system = "x86_64-linux";
+            config.allowUnfree = true;
+          };
+          pkgs-custom = import ./packages (import nixpkgs {
+            system = "x86_64-linux";
+            config.allowUnfree = true;
+          });
+        };
+      };
     };
   };
 }

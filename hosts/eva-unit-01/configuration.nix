@@ -23,6 +23,7 @@
     ../../features/programs/nix.nix
     ../../features/programs/obs-studio.nix
     ../../features/programs/spotify.nix
+    ../../features/programs/ssh.nix
     ../../features/programs/starship.nix
     ../../features/programs/steam.nix
     ../../features/programs/thunar.nix
